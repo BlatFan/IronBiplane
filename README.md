@@ -1,6 +1,8 @@
 [![Image](https://img.shields.io/static/v1?label=&message=CurseForge&color=ECEBE6&labelColor=2F4858&style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/iron-biplane)
 [![Image](https://img.shields.io/static/v1?label=&message=Modrinth&color=ECEBE6&labelColor=2F4858&style=for-the-badge&logo=modrinth&logoColor=green)](https://modrinth.com/mod/iron-biplane)
 
+[![Image](https://www.blatfan.am/banner/?texture_scale=1&font_size=20&text=BlatFan)](https://modrinth.com/mod/iron-biplane)
+
 ![About](https://www.blatfan.am/banner/?texture_scale=2&font_size=30&banner=biplane&text=About)
 
 An addon for [Immersive Aircraft](https://modrinth.com/mod/immersive-aircraft) which adds 5 aircraft and 5 engines (+2 if loaded [Blatium](https://modrinth.com/mod/blatium)).
